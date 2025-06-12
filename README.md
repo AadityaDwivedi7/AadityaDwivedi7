@@ -1,3 +1,3 @@
 - 👋 Hi, I’m @AadityaDwivedi7
-- 👀 I’m interested in full stack development
+- 👀 I’m interested in Data Science 
 - � My E-MAIL - adidwivedi72@gmail.com
